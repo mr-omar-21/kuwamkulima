@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Welcome to Kuwa Mkulima!</title>
+    <style>
+        html, body {
+            margin: 0;
+            padding: 0;
+            width: 100%;
+            height: 100%;
+            overflow: hidden;
+        }
+        .landing-container {
+            width: 100%;
+            height: 100%;
+            /* Desktop background */
+            background-image: url('images/landing_desktop.jpg');
+            background-size: cover;
+            background-position: center;
+            position: relative;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        .play-button-container {
+            position: absolute;
+            /* Positioning the button container based on desktop image layout */
+            top: 55%; 
+            left: 50%;
+            transform: translate(-50%, -50%);
+        }
+        .play-button {
+            display: block;
+            width: 250px; /* A fixed width for better control */
+            padding: 20px 0;
+            background-color: #4CAF50; /* A vibrant green */
+            color: white;
+            text-align: center;
+            text-decoration: none;
+            font-size: 1.8rem;
+            font-weight: bold;
+            font-family: Arial, sans-serif;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.4);
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+        }
+        .play-button:hover {
+            transform: scale(1.05);
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.5);
+        }
+
+        /* Media query for mobile devices */
+        @media (max-width: 768px) {
+            .landing-container {
+                /* Mobile background */
+                background-image: url('images/landing_mobile.jpg');
+            }
+            .play-button-container {
+                 /* Repositioning the button for the mobile image layout */
+                top: 60%;
+            }
+            .play-button {
+                width: 200px;
+                padding: 15px 0;
+                font-size: 1.5rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="landing-container">
+        <div class="play-button-container">
+            <a href="game.html" class="play-button">PLAY</a>
+        </div>
+    </div>
+</body>
+</html>
